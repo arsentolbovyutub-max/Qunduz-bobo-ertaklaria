@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.results{
+    background-color: white;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px lightblue;
+}
+
+.results__container{
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.results__title{
+    color: slategray;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.results__circle{
+    background: linear-gradient(royalblue, blue);
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.results__percent{
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+}
+
+.results__of{
+    color: lightblue;
+    font-size: 14px;
+}
+
+.results__rubtitle{
+    font-size: 24px;
+    color: darkslategray;
+    margin-bottom: 15px;
+}
+
+.results__description{
+    color: gray;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.results__item{
+    width: 100%;
+}
+
+.results__item--reaction{
+    background-color: snow color(oran red green blue);
+}
+
+.results__item.--memory{
+    background-color: floralwhite; color: white; }
+
+@media (max-width: 480px) {
+    .results{
+        max-width: 90%;
+        border-radius: 20px;
+    }
+    
+}
